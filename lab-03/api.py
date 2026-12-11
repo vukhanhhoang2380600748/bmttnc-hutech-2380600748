@@ -43,8 +43,13 @@ def rsa_decrypt():
         key = private_key
     else:
         return jsonify({'error': 'Invalid key type'})
-    ciphertext = bytes.fromhex(ciphertext_hex)
+    try:
+        ciphertext = bytes.fromhex(ciphertext_hex)
+    except ValueError:
+        return jsonify({'error': 'Invalid ciphertext hex'}), 400
     decrypted_message = rsa_cipher.decrypt(ciphertext, key)
+    if decrypted_message is False:
+        return jsonify({'error': 'Decryption failed'}), 400
     return jsonify({'decrypted_message': decrypted_message})
 
 

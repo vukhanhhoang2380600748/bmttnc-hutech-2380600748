@@ -61,13 +61,17 @@ class MyApp(QMainWindow):
             response = requests.post(url, json=payload)
             if response.status_code == 200:
                 data = response.json()
-                self.ui.txt_plain_text.setText(data["decrypted_message"])
+                self.ui.txt_plain_text.setText(str(data["decrypted_message"]))
 
                 msg = QMessageBox()
                 msg.setIcon(QMessageBox.Information)
                 msg.setText("Decrypted Successfully")
                 msg.exec_()
             else:
+                msg = QMessageBox()
+                msg.setIcon(QMessageBox.Warning)
+                msg.setText("Decrypted Fail")
+                msg.exec_()
                 print("Error while calling API")
         except requests.exceptions.RequestException as e:
             print("Error: %s" % str(e))
