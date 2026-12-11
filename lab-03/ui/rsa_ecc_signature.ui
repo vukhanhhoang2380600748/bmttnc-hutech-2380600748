@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>960</width>
+    <height>440</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>RSA &amp; ECC Digital Signature</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_title">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>15</y>
+      <width>500</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="text">
+     <string>RSA &amp; ECC DIGITAL SIGNATURE</string>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="group_rsa">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>65</y>
+      <width>450</width>
+      <height>330</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="title">
+     <string>RSA Digital Signature</string>
+    </property>
+    <widget class="QPushButton" name="btn_rsa_gen_keys">
+     <property name="geometry">
+      <rect>
+       <x>145</x>
+       <y>28</y>
+       <width>160</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Generate RSA Keys</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_rsa_info">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>72</y>
+       <width>80</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Information:</string>
+     </property>
+    </widget>
+    <widget class="QTextEdit" name="txt_rsa_info">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>72</y>
+       <width>330</width>
+       <height>85</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_rsa_sign">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>175</y>
+       <width>80</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Signature:</string>
+     </property>
+    </widget>
+    <widget class="QTextEdit" name="txt_rsa_sign">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>175</y>
+       <width>330</width>
+       <height>85</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_rsa_sign">
+     <property name="geometry">
+      <rect>
+       <x>115</x>
+       <y>280</y>
+       <width>110</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Sign (RSA)</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_rsa_verify">
+     <property name="geometry">
+      <rect>
+       <x>275</x>
+       <y>280</y>
+       <width>110</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Verify (RSA)</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="group_ecc">
+    <property name="geometry">
+     <rect>
+      <x>490</x>
+      <y>65</y>
+      <width>450</width>
+      <height>330</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="title">
+     <string>ECC Digital Signature</string>
+    </property>
+    <widget class="QPushButton" name="btn_ecc_gen_keys">
+     <property name="geometry">
+      <rect>
+       <x>145</x>
+       <y>28</y>
+       <width>160</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Generate ECC Keys</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_ecc_info">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>72</y>
+       <width>80</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Information:</string>
+     </property>
+    </widget>
+    <widget class="QTextEdit" name="txt_ecc_info">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>72</y>
+       <width>330</width>
+       <height>85</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_ecc_sign">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>175</y>
+       <width>80</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Signature:</string>
+     </property>
+    </widget>
+    <widget class="QTextEdit" name="txt_ecc_sign">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>175</y>
+       <width>330</width>
+       <height>85</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_ecc_sign">
+     <property name="geometry">
+      <rect>
+       <x>115</x>
+       <y>280</y>
+       <width>110</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Sign (ECC)</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_ecc_verify">
+     <property name="geometry">
+      <rect>
+       <x>275</x>
+       <y>280</y>
+       <width>110</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>Verify (ECC)</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>960</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
